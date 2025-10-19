@@ -1,0 +1,29 @@
+body {
+  margin: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.profile_picture {
+  width: 150px;
+  border-radius: 100%;
+}
+
+.card {
+  display: flex;
+  padding: 20px;
+  justify-content: space-around;
+  width: 400px;
+  margin: 0px auto;
+  background-color: #1780a1;
+  color: #20010d;
+  text-shadow: 2px 2px 5px #892b64;
+  border-radius: 5%;
+  hover
+  animation:
+}
+
+.border {
+  border-bottom: 8px solid #892b64;
+}
+article {
+  text-align: center;
+}
